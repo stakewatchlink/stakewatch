@@ -3142,5 +3142,9 @@
 {"name":"UnbondingPeriodStarted","block":26519317,"tx":"0x4b3e0b76541b28fc3c3d7d2633389dcb0838109f9fac60c27d011862f0cccff6","logIndex":182,"staker":"0x54Ef1F08b5c79cF22D4FeD26Eb3179c691B2785f"},
 {"name":"UnbondingPeriodStarted","block":26519348,"tx":"0x08abd2312271815e846e60061972ab4f091d067a6a3b69b3bed6bbaf1564b9ac","logIndex":141,"staker":"0xA7c6a2433d10b20f3d1cfA1EC67bcb3c9CB71831"},
 {"name":"Unstaked","block":26519690,"tx":"0x2652a6f47268c56389afe81b98c57dc90bce1f2d34a3442aa3438ec0612cc34e","logIndex":512,"staker":"0x29b61F5e94Ba5484AcabE8eA9281A017D370E479","amount":325.31,"newStake":7000.001958608,"newTotalPrincipal":40874674.69},
-{"name":"Staked","block":26519691,"tx":"0x8a897634ea3b13591749d6d8d04326ccf043d65868d7bcccf0309853d51eb67f","logIndex":248,"staker":"0x3DBD8D30aB53F49bB5ef47D6D2557b1839d08C71","amount":325.31,"newStake":7127.793693145518,"newTotalPrincipal":40875000}
+{"name":"Staked","block":26519691,"tx":"0x8a897634ea3b13591749d6d8d04326ccf043d65868d7bcccf0309853d51eb67f","logIndex":248,"staker":"0x3DBD8D30aB53F49bB5ef47D6D2557b1839d08C71","amount":325.31,"newStake":7127.793693145518,"newTotalPrincipal":40875000},
+{"name":"Unstaked","block":26521284,"tx":"0xd1eb0cfaefb3e45e4a38560eb8ad7492ab924cf65b31e6235281cf7c99112fbe","logIndex":529,"staker":"0xbE26Ee84d5CA660c30f9bffAf695f69b418Ba8dF","amount":300,"newStake":1700.00709,"newTotalPrincipal":40874700},
+{"name":"Staked","block":26521285,"tx":"0x5b046617838c6dddf7bf84e5ec3175b3cf0e3334b3129c662fa36de2c93997c1","logIndex":17,"staker":"0x3DBD8D30aB53F49bB5ef47D6D2557b1839d08C71","amount":300,"newStake":7427.793693145518,"newTotalPrincipal":40875000},
+{"name":"Unstaked","block":26521301,"tx":"0xcf82aa8d2f28812bd50ce0aed0ccb9e38d72e54cf6aed269906750af6844698d","logIndex":750,"staker":"0xbE26Ee84d5CA660c30f9bffAf695f69b418Ba8dF","amount":200,"newStake":1500.00709,"newTotalPrincipal":40874800},
+{"name":"Staked","block":26521302,"tx":"0x88e230d6d11eed3cd013c2e4410a1f763bc1c1ae68ff41bb2a21e0bee66341e0","logIndex":359,"staker":"0x3DBD8D30aB53F49bB5ef47D6D2557b1839d08C71","amount":200,"newStake":7627.793693145518,"newTotalPrincipal":40875000}
 ]
