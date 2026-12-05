@@ -3335,5 +3335,10 @@
 {"name":"UnbondingPeriodStarted","block":26559569,"tx":"0x71d022f8d324f036ee18df3f076de98c0145abfd35b57047f4f0dcd417727e0b","logIndex":186,"staker":"0x831B752d00640c3E9Dee40787C781a012F93482b"},
 {"name":"UnbondingPeriodStarted","block":26561103,"tx":"0x5175ae97de2692f6346aea86b70ffddff02e9f7e615475f746e947714ebaa795","logIndex":80,"staker":"0x07C3C91A2316e50CE0230EFbAD4f3fc52774B98e"},
 {"name":"UnbondingPeriodStarted","block":26561299,"tx":"0x5e88b0c95fbdc72b7995ab7b6bc3ac97bb136f1f09e0a4a0e4a8f71318c6c9a6","logIndex":28,"staker":"0xE500dDa06570Bd9cD6feE326A5eE820561D041B2"},
-{"name":"UnbondingPeriodStarted","block":26561567,"tx":"0x97f10cf2467ebfd3d7ededb29c181d34d8530c73afa292b548114fea1b96f33a","logIndex":561,"staker":"0x7aB5f9061EFF4f67F9BfA7015ab430DA2634ED62"}
+{"name":"UnbondingPeriodStarted","block":26561567,"tx":"0x97f10cf2467ebfd3d7ededb29c181d34d8530c73afa292b548114fea1b96f33a","logIndex":561,"staker":"0x7aB5f9061EFF4f67F9BfA7015ab430DA2634ED62"},
+{"name":"UnbondingPeriodStarted","block":26562561,"tx":"0x14f766e61a344acc2f1dc2b738dee6de4d20e5416087d3df5359df91f77a1183","logIndex":666,"staker":"0x210004491ACaF980Ea39B4E0eb3560A886Ddb301"},
+{"name":"UnbondingPeriodStarted","block":26562811,"tx":"0x648f2113a8ba8e1a42fa0f168f6afac59179a80461e3236cc9f7cb73d747ff7a","logIndex":467,"staker":"0xACc0E80e3CCcede7D2948Ab542700BB9499d2623"},
+{"name":"UnbondingPeriodStarted","block":26564560,"tx":"0x14d233a520f73d3573cba7a1242797ed86c7ade83322fa24f7c77e2d23ba3e0c","logIndex":342,"staker":"0x224bcC023bAa549b273AEF8B54e2A79a25603140"},
+{"name":"UnbondingPeriodStarted","block":26564763,"tx":"0x34cfdba4891186234177c250b49a8f85bed9250e5e9118590e1cd0ae193b1a66","logIndex":114,"staker":"0xe1b04F0AEaE6083Abfc7682820f556c0da3457d3"},
+{"name":"UnbondingPeriodStarted","block":26564927,"tx":"0x162610743ba433b6ac39acb39ff9fb95206170b74fdb501eb180cad9409b3816","logIndex":34,"staker":"0x81D4fAc32CDccA8C1fe8Ca3Acafc4bcF8F390E19"}
 ]
