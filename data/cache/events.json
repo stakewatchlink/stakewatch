@@ -3870,5 +3870,9 @@
 {"name":"UnbondingPeriodStarted","block":26632600,"tx":"0xd46910a4212fa3710885178cbbb6992517c3a6fd3706810baea33383292a4b4b","logIndex":186,"staker":"0x953126959767A1186690D4e1DD29C813c094a8d5"},
 {"name":"UnbondingPeriodStarted","block":26633625,"tx":"0x4853db84d6aaea2e70e9b52bb7d784e4ffe1595b4ba299115eba8c88b3171eae","logIndex":31,"staker":"0xe9B72CA3De3ec6Fe4d361B236825A449D731e55a"},
 {"name":"UnbondingPeriodStarted","block":26633641,"tx":"0x4713cec70209aec94be59943b227676fc7d5612702f829a287589f5adbc75a3f","logIndex":44,"staker":"0x2a3FD3c1148aAe512de62c569559894C03e36c34"},
-{"name":"UnbondingPeriodStarted","block":26633868,"tx":"0xdde1a1721c226041312598c88071d7fa4a0a396d8a2a71230206a7fb0f7c1356","logIndex":441,"staker":"0x992069B749cD27318a2a5AB74c30164cbEd9ed20"}
+{"name":"UnbondingPeriodStarted","block":26633868,"tx":"0xdde1a1721c226041312598c88071d7fa4a0a396d8a2a71230206a7fb0f7c1356","logIndex":441,"staker":"0x992069B749cD27318a2a5AB74c30164cbEd9ed20"},
+{"name":"Unstaked","block":26637863,"tx":"0x9935255ca720dcaddd57648b71a35c7fb57e52ccbb74c2424adddf716a840b6a","logIndex":252,"staker":"0xAb62cC21cdC6Eb61fF42D73fAC0c6DA5aB4D1fD1","amount":647.0826395708126,"newStake":0,"newTotalPrincipal":40874352.91736043},
+{"name":"Staked","block":26637864,"tx":"0x1787f73427950358a9564943470ab558d241a49881f120e13f2b80bcfe212d0e","logIndex":21,"staker":"0x272C9B026D3ae03928C0766b2d4098460d4FFdDB","amount":645,"newStake":645,"newTotalPrincipal":40874997.91736043},
+{"name":"Staked","block":26637879,"tx":"0x94d232b9887f11454e4e53119575166808339a2a994fcfe6ad73cf8926b680c4","logIndex":1321,"staker":"0x8A8709359a189Fd560f1fc73C5465a0A00A56D98","amount":2.0826395708126,"newStake":3.6438129877498566,"newTotalPrincipal":40875000},
+{"name":"UnbondingPeriodStarted","block":26638878,"tx":"0x3ef8ba31043527f71ddb98b4f86f0da3db9cac403edaa46cde4f3d536aa5a3a2","logIndex":306,"staker":"0x6f623DdF4500ef63D2F1bD50003a12ee26A12a62"}
 ]
